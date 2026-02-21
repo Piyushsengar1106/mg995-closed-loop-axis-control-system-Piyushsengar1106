@@ -8,6 +8,10 @@ void setup() {
 // write your initialization code here
     Serial.begin(9600);
     axisServo.attach(SERVO_PIN);
+    Serial.println("========================================");
+    Serial.println(" MG995 Closed-Loop Axis Control System ");
+    Serial.println(" Enter angle (0 - 180) via Serial ");
+    Serial.println("========================================");
 }
 
 
