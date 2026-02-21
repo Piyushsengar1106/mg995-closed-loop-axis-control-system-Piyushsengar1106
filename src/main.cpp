@@ -1,7 +1,16 @@
 #include <Arduino.h>
 #include <Servo.h>
 
-
+/**
+* @file main.cpp
+* @brief MG995 Closed-Loop Axis Control System
+* @author Piyush
+* @date 2026-02-19
+*
+* @details
+* Implements PWM-based closed-loop control for MG995 servo motor.
+* Accepts angle input via Serial Monitor and validates range (0–180).
+*/
 
 Servo axisServo;
 constexpr int SERVO_PIN = 9;
