@@ -17,4 +17,25 @@ void setup() {
 
 void loop() {
 // write your code here
+    if (Serial.available() > 0)
+    {
+        targetAngle = Serial.parseInt();
+        if (targetAngle >= 0 && targetAngle <= 180)
+        {
+            axisServo.write(targetAngle);
+            Serial.print("Servo moved to angle: ");
+            Serial.print(targetAngle);
+            Serial.println(" degrees");
+        }
+        else
+        {
+            Serial.println("Error: Invalid angle! Enter 0–180 only.");
+        }
+
+        // Clear serial buffer
+        while (Serial.available() > 0)
+        {
+            Serial.read();
+        }
+    }
 }
