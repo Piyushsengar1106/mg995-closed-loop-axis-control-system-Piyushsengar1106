@@ -6,6 +6,8 @@ constexpr int SERVO_PIN = 9;
 int targetAngle = 0;
 void setup() {
 // write your initialization code here
+    Serial.begin(9600);
+    axisServo.attach(SERVO_PIN);
 }
 
 
